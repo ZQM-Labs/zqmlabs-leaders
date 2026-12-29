@@ -50,12 +50,12 @@ The direct-upload script is not a portable standalone uploader. It imports Muse'
 
 Maintained independently by ZQM Labs. The page is a single static `site/index.html`; the deployment helper depends on the Muse environment and is not portable to a clean workstation. Recheck the target Cloudflare Pages project, API contract, and live content before any deployment or availability claim.
 
-## License
-
-MIT — see [LICENSE](LICENSE). Third-party content and API data retain their own terms.
-
 ## History
 
 Stood up 2026-10-23 as a focused-content host (it previously mirrored
 the apex site). Repo created the same day at Alex's direction so the
 source survives any single machine.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Third-party content and API data retain their own terms.
