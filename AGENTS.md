@@ -4,7 +4,7 @@
 - Repository: `ZQM-Labs/zqmlabs-leaders`
 - Brand context: ZQM Labs; verify actual ownership for shared or legacy components.
 - Visibility at installation: public.
-- Repository role: ZQM Labs repository. Establish its actual purpose and canonical ownership from README, source tree, ADRs, and current consumers before changing behavior or interfaces.
+- Repository role: Public static source for leaders.zqmlabs.com, a ZQM Labs hosting/community-organizer information page with a Communities directory rendered from a public API; the direct-upload helper is Muse-environment-specific.
 
 ## Institutional context
 This is a public repository: include only approved public information. Do not copy private institutional records, client data, internal architecture, private endpoints, or operational details here. Request authorized context from the owner if nonpublic decisions are needed.
@@ -25,3 +25,8 @@ This is a public repository: include only approved public information. Do not co
 - Confirm scope and behavior from current source, not the repository name alone.
 - Update docs/provenance when interfaces, schemas, datasets, procedures, or public claims change.
 - Report outcome, evidence, blockers, and next action.
+
+## Repository-specific operating boundaries
+- Treat the page as informational. Verify the Communities API, published hosting offers, Cloudflare Pages project, and live hosted-game service independently before making availability claims.
+- `deploy.py` imports a fixed Muse credential helper and requires a surrogate Cloudflare credential; it is not a portable uploader. Do not run deployment or expose credentials without explicit authorization.
+- Preserve safety/supervision guidance and avoid implying a staffed event, confirmed venue, live host, or active paid tier from static page content.
