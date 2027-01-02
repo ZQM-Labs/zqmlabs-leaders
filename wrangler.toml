@@ -1,0 +1,5 @@
+# Cloudflare Pages direct-upload project for leaders.zqmlabs.com.
+# Build first: python3 build.py  (see DEPLOY.md)
+name = "leaders"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
